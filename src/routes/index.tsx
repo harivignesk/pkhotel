@@ -6,7 +6,7 @@ import { ChefsSpecial } from "../components/ChefsSpecial";
 import { WhyChoose } from "../components/WhyChoose";
 import { Gallery } from "../components/Gallery";
 import { Reviews } from "../components/Reviews";
-import { Reservation } from "../components/Reservation";
+import { PartyHallSection } from "../components/PartyHallSection";
 import { Contact } from "../components/Contact";
 
 export const Route = createFileRoute("/")({
@@ -27,7 +27,7 @@ function Index() {
       <WhyChoose />
       <Gallery />
       <Reviews />
-      <Reservation />
+      <PartyHallSection />
       <Contact />
     </>
   );

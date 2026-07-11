@@ -2,13 +2,14 @@ import { Link } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Menu, Phone, X } from "lucide-react";
 import { SITE } from "../lib/site";
+import { PKLogo } from "./PKLogo";
 
 const links = [
   { label: "Home", to: "/" },
   { label: "About", to: "/about" },
   { label: "Menu", to: "/menu" },
   { label: "Gallery", to: "/gallery" },
-  { label: "Reservation", to: "/reservation" },
+  { label: "Party Hall", to: "/party-hall" },
   { label: "Contact", to: "/contact" },
 ] as const;
 
@@ -33,15 +34,14 @@ export function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-5 lg:px-8">
         <Link to="/" className="group flex items-center gap-3">
-          <div className="grid h-11 w-11 shrink-0 place-items-center rounded-full border border-[color:var(--gold)]/60 bg-[color:var(--maroon)]/40 backdrop-blur">
-            <span className="font-display text-lg font-bold gold-text">PK</span>
-          </div>
+          <PKLogo size={46} className="transition-transform group-hover:scale-105" />
           <div className="hidden sm:block">
-            <div className="font-display text-lg font-bold leading-none text-[color:var(--cream)]">
-              {SITE.name}
+            <div className="font-sans font-black text-xl tracking-wide text-[color:var(--gold)] leading-none">
+              P.K. HOTEL
             </div>
-            <div className="mt-1 text-[10px] tracking-[0.3em] text-[color:var(--gold)]/80">
-              SIVAKASI
+            <div className="mt-1 flex items-center gap-1.5 font-sans text-[9px] font-bold tracking-[0.2em] text-[color:var(--cream)]/90">
+              <span>FAMILY RESTAURANT</span>
+              <span className="rounded bg-[color:var(--destructive)] px-1 py-0.5 text-[8px] font-black text-white border border-[color:var(--gold)]/60 leading-none">A/C</span>
             </div>
           </div>
         </Link>

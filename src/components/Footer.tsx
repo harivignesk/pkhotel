@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { MapPin, Phone, Clock } from "lucide-react";
+import { PKLogo } from "./PKLogo";
 
 const FacebookIcon = (p: React.SVGProps<SVGSVGElement>) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...p}><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.7-1.6h1.6V3.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.2H7.7V13h2.6v8h3.2z"/></svg>
@@ -20,12 +21,15 @@ export function Footer() {
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
             <div className="flex items-center gap-3">
-              <div className="grid h-12 w-12 place-items-center rounded-full border border-[color:var(--gold)]/50 bg-[color:var(--maroon)]/40">
-                <span className="font-display text-xl font-bold gold-text">PK</span>
-              </div>
+              <PKLogo size={46} />
               <div>
-                <div className="font-display text-xl font-bold text-[color:var(--cream)]">{SITE.name}</div>
-                <div className="text-[10px] tracking-[0.28em] text-[color:var(--gold)]">SINCE FAMILY DINING</div>
+                <div className="font-sans font-black text-xl tracking-wide text-[color:var(--gold)] leading-none">
+                  P.K. HOTEL
+                </div>
+                <div className="mt-1 flex items-center gap-1 font-sans text-[8px] font-bold tracking-[0.18em] text-[color:var(--cream)]/90 uppercase">
+                  <span>FAMILY RESTAURANT</span>
+                  <span className="rounded bg-[color:var(--destructive)] px-0.5 py-0.2 text-[7px] font-black text-white border border-[color:var(--gold)]/60 leading-none">A/C</span>
+                </div>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-[color:var(--cream)]/70">
@@ -54,7 +58,7 @@ export function Footer() {
                 ["About Us", "/about"],
                 ["Our Menu", "/menu"],
                 ["Gallery", "/gallery"],
-                ["Reserve a Table", "/reservation"],
+                ["Party Hall Booking", "/party-hall"],
                 ["Contact", "/contact"],
               ].map(([label, to]) => (
                 <li key={to}>

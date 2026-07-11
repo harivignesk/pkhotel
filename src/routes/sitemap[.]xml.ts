@@ -12,7 +12,7 @@ export const Route = createFileRoute("/sitemap.xml")({
           { path: "/about", priority: "0.8", changefreq: "monthly" },
           { path: "/menu", priority: "0.9", changefreq: "weekly" },
           { path: "/gallery", priority: "0.7", changefreq: "monthly" },
-          { path: "/reservation", priority: "0.9", changefreq: "monthly" },
+          { path: "/party-hall", priority: "0.9", changefreq: "monthly" },
           { path: "/contact", priority: "0.8", changefreq: "monthly" },
         ];
         const xml =

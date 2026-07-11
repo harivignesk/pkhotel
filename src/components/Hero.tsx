@@ -42,29 +42,13 @@ export function Hero() {
             <Link to="/menu" className="btn-gold">
               <UtensilsCrossed className="h-4 w-4" /> View Menu
             </Link>
-            <Link to="/reservation" className="btn-outline-gold">
-              <Calendar className="h-4 w-4" /> Reserve Table
+            <Link to="/party-hall" className="btn-outline-gold">
+              <Calendar className="h-4 w-4" /> Book Party Hall
             </Link>
             <a href={`tel:${SITE.phone}`} className="btn-outline-gold">
               <Phone className="h-4 w-4" /> Order Now
             </a>
           </div>
-
-          <motion.a
-            href={`tel:${SITE.phone}`}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.6, duration: 0.8 }}
-            className="mt-10 inline-flex items-center gap-3 rounded-full border border-[color:var(--gold)]/40 bg-black/30 px-5 py-3 backdrop-blur-md"
-          >
-            <span className="grid h-9 w-9 place-items-center rounded-full bg-[color:var(--gold)] text-[color:var(--brown)]">
-              <Phone className="h-4 w-4" />
-            </span>
-            <span className="flex flex-col leading-tight">
-              <span className="text-[10px] tracking-[0.28em] text-[color:var(--gold)]">CALL FOR RESERVATION</span>
-              <span className="font-display text-xl font-semibold text-[color:var(--cream)]">{SITE.phoneDisplay}</span>
-            </span>
-          </motion.a>
         </motion.div>
 
         {/* Floating stat cards */}

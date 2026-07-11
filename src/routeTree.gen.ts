@@ -10,7 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ReservationRouteImport } from './routes/reservation'
+import { Route as PartyHallRouteImport } from './routes/party-hall'
 import { Route as MenuRouteImport } from './routes/menu'
 import { Route as GalleryRouteImport } from './routes/gallery'
 import { Route as ContactRouteImport } from './routes/contact'
@@ -22,9 +22,9 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ReservationRoute = ReservationRouteImport.update({
-  id: '/reservation',
-  path: '/reservation',
+const PartyHallRoute = PartyHallRouteImport.update({
+  id: '/party-hall',
+  path: '/party-hall',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MenuRoute = MenuRouteImport.update({
@@ -59,7 +59,7 @@ export interface FileRoutesByFullPath {
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/menu': typeof MenuRoute
-  '/reservation': typeof ReservationRoute
+  '/party-hall': typeof PartyHallRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesByTo {
@@ -68,7 +68,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/menu': typeof MenuRoute
-  '/reservation': typeof ReservationRoute
+  '/party-hall': typeof PartyHallRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesById {
@@ -78,7 +78,7 @@ export interface FileRoutesById {
   '/contact': typeof ContactRoute
   '/gallery': typeof GalleryRoute
   '/menu': typeof MenuRoute
-  '/reservation': typeof ReservationRoute
+  '/party-hall': typeof PartyHallRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRouteTypes {
@@ -89,7 +89,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/gallery'
     | '/menu'
-    | '/reservation'
+    | '/party-hall'
     | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -98,7 +98,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/gallery'
     | '/menu'
-    | '/reservation'
+    | '/party-hall'
     | '/sitemap.xml'
   id:
     | '__root__'
@@ -107,7 +107,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/gallery'
     | '/menu'
-    | '/reservation'
+    | '/party-hall'
     | '/sitemap.xml'
   fileRoutesById: FileRoutesById
 }
@@ -117,7 +117,7 @@ export interface RootRouteChildren {
   ContactRoute: typeof ContactRoute
   GalleryRoute: typeof GalleryRoute
   MenuRoute: typeof MenuRoute
-  ReservationRoute: typeof ReservationRoute
+  PartyHallRoute: typeof PartyHallRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
@@ -130,11 +130,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof SitemapDotxmlRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/reservation': {
-      id: '/reservation'
-      path: '/reservation'
-      fullPath: '/reservation'
-      preLoaderRoute: typeof ReservationRouteImport
+    '/party-hall': {
+      id: '/party-hall'
+      path: '/party-hall'
+      fullPath: '/party-hall'
+      preLoaderRoute: typeof PartyHallRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/menu': {
@@ -181,7 +181,7 @@ const rootRouteChildren: RootRouteChildren = {
   ContactRoute: ContactRoute,
   GalleryRoute: GalleryRoute,
   MenuRoute: MenuRoute,
-  ReservationRoute: ReservationRoute,
+  PartyHallRoute: PartyHallRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
