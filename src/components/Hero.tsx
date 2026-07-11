@@ -7,16 +7,23 @@ import { SITE } from "../lib/site";
 export function Hero() {
   return (
     <section className="relative min-h-[100svh] w-full overflow-hidden bg-[color:var(--brown)]">
-      {/* Background image with ken burns (video placeholder). If a hero video is added later, swap this for <video autoPlay muted loop playsInline poster={heroImg}> */}
-      <div className="absolute inset-0 ken-burns">
-        <img
-          src={heroImg}
-          alt="Signature South Indian feast at PK Hotel"
+      {/* Background video with fallback image */}
+      <div className="absolute inset-0 overflow-hidden">
+        <video
+          autoPlay
+          muted
+          loop
+          playsInline
+          poster={heroImg}
           className="h-full w-full object-cover"
-          width={1920}
-          height={1200}
-          fetchPriority="high"
-        />
+        >
+          <source src="/foodvideo.mp4" type="video/mp4" />
+          <img
+            src={heroImg}
+            alt="Signature South Indian feast at PK Hotel"
+            className="h-full w-full object-cover ken-burns"
+          />
+        </video>
       </div>
       {/* Overlays */}
       <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/50 to-[color:var(--brown)]" />
