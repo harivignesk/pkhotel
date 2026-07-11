@@ -1,5 +1,15 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, MapPin, Phone, Clock, Youtube } from "lucide-react";
+import { MapPin, Phone, Clock } from "lucide-react";
+
+const FacebookIcon = (p: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" {...p}><path d="M13.5 21v-8h2.7l.4-3.2h-3.1V7.7c0-.9.3-1.6 1.7-1.6h1.6V3.2c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.2H7.7V13h2.6v8h3.2z"/></svg>
+);
+const InstagramIcon = (p: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" {...p}><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+);
+const YoutubeIcon = (p: React.SVGProps<SVGSVGElement>) => (
+  <svg viewBox="0 0 24 24" fill="currentColor" {...p}><path d="M22 8.2c-.2-1.4-.9-2.4-2.3-2.6C17.4 5.2 12 5.2 12 5.2s-5.4 0-7.7.4C2.9 5.8 2.2 6.8 2 8.2 1.6 10.5 1.6 12 1.6 12s0 1.5.4 3.8c.2 1.4.9 2.4 2.3 2.6 2.3.4 7.7.4 7.7.4s5.4 0 7.7-.4c1.4-.2 2.1-1.2 2.3-2.6.4-2.3.4-3.8.4-3.8s0-1.5-.4-3.8zM10 15.5v-7l6 3.5-6 3.5z"/></svg>
+);
 import { SITE } from "../lib/site";
 
 export function Footer() {
@@ -22,7 +32,7 @@ export function Footer() {
               A trusted family restaurant in Sivakasi serving authentic South Indian, Chinese, tandoori and biryani specialties.
             </p>
             <div className="mt-5 flex gap-3">
-              {[Facebook, Instagram, Youtube].map((Icon, i) => (
+              {[FacebookIcon, InstagramIcon, YoutubeIcon].map((Icon, i) => (
                 <a
                   key={i}
                   href="#"
