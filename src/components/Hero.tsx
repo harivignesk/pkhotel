@@ -8,7 +8,7 @@ export function Hero() {
   return (
     <section className="relative min-h-[100svh] w-full overflow-hidden bg-[color:var(--brown)]">
       {/* Background video with fallback image */}
-      <div className="absolute inset-0 overflow-hidden">
+      <div className="absolute inset-0 overflow-hidden opacity-40">
         <video
           autoPlay
           muted
